@@ -1,0 +1,21 @@
+# Ontoshire publishing manifest — a MIRROR.
+#
+# This repository contains no RDF. GoodRelations — e-commerce vocabulary is published by
+# somebody else; the manifest names their canonical URL and Ontoshire fetches
+# it unchanged at publish time. Nothing here is a fork, and nothing here is
+# maintained by Ontoshire.
+#
+# Source:  http://purl.org/goodrelations/v1.owl
+# Licence: CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
+
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<> a dcat:Catalog ;
+    dcat:dataset <#onto> .
+
+<#onto> a dcat:Dataset ;
+    dcterms:title "GoodRelations — e-commerce vocabulary" ;
+    dcterms:identifier <http://purl.org/goodrelations/v1#> ;
+    dcterms:license <https://creativecommons.org/licenses/by/3.0/> ;
+    dcat:distribution [ dcat:downloadURL <http://purl.org/goodrelations/v1.owl> ] .
