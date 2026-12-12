@@ -8,7 +8,7 @@ when a version is published.
 
 | | |
 |---|---|
-| Source | <https://purl.org/goodrelations/v1.owl> |
+| Source | <https://www.heppnetz.de/ontologies/goodrelations/v1.owl> |
 | Ontology IRI | `http://purl.org/goodrelations/v1#` |
 | Licence | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 
